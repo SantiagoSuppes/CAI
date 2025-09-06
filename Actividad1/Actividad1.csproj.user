@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Aprobacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ConfirmacionDeRecepcion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Entrega_de_Materiales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="OrdenDeCompra.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SolicitudDeMateriales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
